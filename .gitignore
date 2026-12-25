@@ -1,0 +1,12 @@
+# Dữ liệu nội bộ KHÔNG BAO GIỜ vào kho này (kho công khai)
+private/
+*.local.*
+*.local
+dump/
+xuat/
+*.xlsx
+*.xls
+*.md.bak
+MMH_B*d*li*u*th*u*.md
+__pycache__/
+.DS_Store
